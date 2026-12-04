@@ -1,8 +1,8 @@
 {
-    "id": "2026-12-03",
-    "ctl": 1.1612583,
-    "atl": 1.207891,
-    "rampRate": 0.1937198,
+    "id": "2026-12-04",
+    "ctl": 1.1339359,
+    "atl": 1.047094,
+    "rampRate": 0.18916196,
     "ctlLoad": 0.0,
     "atlLoad": 0.0,
     "sportInfo": [
@@ -13,9 +13,9 @@
             "pMax": 575.4006
         }
     ],
-    "updated": "2026-12-03T01:28:39.071+00:00",
+    "updated": "2026-11-29T16:20:51.378+00:00",
     "weight": null,
-    "restingHR": 58,
+    "restingHR": null,
     "hrv": null,
     "hrvSDNN": null,
     "menstrualPhase": null,
